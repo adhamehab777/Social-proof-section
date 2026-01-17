@@ -1,0 +1,98 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+body{
+    background-color: hsl(300, 24%, 96%);
+}
+.testimoials{
+    padding: 80px 60px;
+
+}
+.container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    padding: 0 220px;
+}
+
+.text .pio h1{
+    color: hsl(300, 43%, 22%);
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.pio p{
+    color: #777;
+    font-size: 15px;
+    line-height: 1.6;
+}
+.ratings{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: flex-end;
+}
+.rate{
+    background-color: hsl(304, 11%, 72%);
+    padding: 15px 25px;
+    border-radius: 5px;
+    width: 400px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    color: hsl(304, 31%, 28%);
+    font-weight: bold;
+}
+.cards{
+    display: flex;
+    margin-top: 60px;
+    justify-content:space-between;
+    gap : 25px;
+    padding: 0 220px;
+}
+.card{
+    background-color: hsl(300, 43%, 22%);
+    padding: 30px;
+    width: 300px;
+    height: 250px;
+    border-radius: 8px;
+    color: rgb(219, 219, 219);
+}
+.cardh{
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    margin-bottom: 20px;
+}
+img{
+    border-radius: 50%;
+    width: 40px;
+}
+.cardh h4{
+    font-size: 15px;
+    margin-bottom: 3px;
+}
+.cardh span{
+    color: hsl(333, 51%, 55%);
+    font-size: 16px;
+}
+.card p{
+    font-size: 15px;
+    color: rgb(214, 214, 214);
+    line-height: 1.6;
+}
+.rate:nth-child(1) {
+  transform: translateX(-40px);
+}
+
+.rate:nth-child(2) {
+  transform: translateX(-20px);
+}
+
+.rate:nth-child(3) {
+  transform: translateX(0);
+}
